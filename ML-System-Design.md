@@ -15,3 +15,5 @@
 - Классичейский ML и DL
 - Middle+ python
 - Основы статистики
+
+👉 [Репозиторий курса](https://github.com/HAI-T/ML-System-Design) 👈
