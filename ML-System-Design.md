@@ -1,4 +1,4 @@
-# ML System design
+# Страница курса
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=000000&width=435&lines=%D0%AF+%D0%B2%D0%B0%D1%88%D1%83+%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%83+%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%D0%B8%D0%BB)](https://git.io/typing-svg)
 
