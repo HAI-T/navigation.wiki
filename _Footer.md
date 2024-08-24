@@ -1,1 +1,1 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=000000&width=435&lines=AI+Talent+Hub+forever)](https://git.io/typing-svg)
+![утка делает вещи](https://github.com/HAI-T/navigation/blob/main/Description/%D0%A3%D1%82%D0%BA%D0%B0.gif)
