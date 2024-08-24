@@ -1,6 +1,4 @@
-# Страница курса
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=000000&width=435&lines=Персептроны+автоботы)](https://git.io/typing-svg)
+![header](https://github.com/HAI-T/navigation/blob/main/Description/%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B%20NLP.png)
 
 ## Описание курса
 
